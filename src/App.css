@@ -1,0 +1,15 @@
+/* Global App overrides (if any) */
+.App {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+textarea,
+select {
+  font-family: inherit;
+}
